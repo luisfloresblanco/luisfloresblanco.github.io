@@ -14,14 +14,21 @@
 
   <style>
     :root {
-      --gold: #d6ad58;
+      --gold: #c49a50;
       --dark: #20251f;
       --paper: #f5f1e8;
-      --text: #33372f;
+      --text: #34372f;
+      --muted: #686b61;
+      --white: #fffdf8;
+      --line: #ded8ca;
     }
 
     * {
       box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
     }
 
     body {
@@ -29,46 +36,49 @@
       font-family: 'DM Sans', sans-serif;
       color: var(--text);
       background: var(--paper);
+      line-height: 1.75;
     }
 
+    /* HEADER */
+
     .top {
-      min-height: 270px;
-      padding: 55px 8%;
+      min-height: 265px;
+      padding: 48px 8%;
       color: white;
       background:
-        linear-gradient(rgba(24, 29, 23, .72), rgba(24, 29, 23, .78)),
-        url('kaillachuro.jpg') center 45% / cover;
+        linear-gradient(rgba(24,29,23,.72), rgba(24,29,23,.82)),
+        url('kaillachuro.jpg') center 45% / cover no-repeat;
     }
 
     .top h1 {
       margin: 0;
       font-family: 'Playfair Display', serif;
-      font-size: clamp(38px, 5vw, 58px);
+      font-size: clamp(38px, 5vw, 56px);
       font-weight: 600;
     }
 
     .gold-line {
-      width: 110px;
+      width: 105px;
       height: 4px;
-      margin: 17px 0;
+      margin: 16px 0;
       background: var(--gold);
     }
 
     .top p {
       margin: 0;
-      font-size: 17px;
+      font-size: 16px;
       letter-spacing: .5px;
     }
 
     .back {
       display: inline-block;
-      margin-top: 27px;
+      margin-top: 25px;
       color: white;
       text-decoration: none;
       border: 1px solid var(--gold);
-      padding: 10px 18px;
+      padding: 9px 17px;
       border-radius: 4px;
-      transition: .2s;
+      transition: .25s;
     }
 
     .back:hover {
@@ -76,49 +86,106 @@
       color: var(--dark);
     }
 
+    /* MAIN CONTENT */
+
     main {
-      max-width: 1050px;
-      margin: 55px auto;
+      max-width: 1100px;
+      margin: 55px auto 75px;
       padding: 0 30px;
+    }
+
+    .section {
+      margin-bottom: 55px;
     }
 
     h2 {
       font-family: 'Playfair Display', serif;
-      font-size: 30px;
+      font-size: 32px;
+      font-weight: 600;
       color: var(--dark);
-      margin-bottom: 22px;
+      margin: 0 0 25px;
     }
 
-    .intro {
-      font-size: 17px;
-      line-height: 1.85;
-      max-width: 900px;
+    h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 22px;
+      color: var(--dark);
+      margin: 0 0 17px;
     }
 
-    .intro p {
-      margin-bottom: 20px;
+    /* BIOGRAPHY */
+
+    .bio-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
     }
 
-    .section {
-      margin-top: 55px;
-      padding-top: 30px;
-      border-top: 1px solid #d8d0bf;
+    .bio-card {
+      background: var(--white);
+      padding: 25px;
+      border-left: 4px solid var(--gold);
+      box-shadow: 0 3px 12px rgba(0,0,0,.04);
     }
 
-    .interests {
+    .bio-card ul {
+      padding-left: 20px;
+      margin: 0;
+      line-height: 1.7;
+    }
+
+    .bio-card li {
+      margin-bottom: 17px;
+    }
+
+    .bio-card li:last-child {
+      margin-bottom: 0;
+    }
+
+    .bio-card p {
+      margin: 0;
+      line-height: 1.8;
+    }
+
+    .bio-wide {
+      grid-column: 1 / -1;
+    }
+
+    /* RESEARCH INTERESTS */
+
+    .interest-grid {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
       gap: 18px;
-      margin-top: 25px;
     }
 
-    .interest {
-      padding: 20px;
-      background: #fffdf8;
+    .interest-card {
+      background: var(--white);
+      padding: 22px 24px;
       border-left: 4px solid var(--gold);
       font-size: 15px;
-      line-height: 1.6;
+      font-weight: 500;
     }
+
+    /* METHODS */
+
+    .methods-box {
+      background: var(--white);
+      padding: 30px;
+      border-left: 4px solid var(--gold);
+    }
+
+    .methods-box p {
+      font-size: 15px;
+      line-height: 1.9;
+      margin: 0 0 18px;
+    }
+
+    .methods-box p:last-child {
+      margin-bottom: 0;
+    }
+
+    /* FOOTER */
 
     footer {
       padding: 25px;
@@ -128,20 +195,30 @@
       font-size: 13px;
     }
 
-    @media (max-width: 650px) {
+    @media (max-width: 700px) {
       .top {
         padding: 40px 25px;
       }
 
       main {
-        margin: 35px auto;
-        padding: 0 22px;
+        margin: 35px auto 50px;
+        padding: 0 20px;
       }
 
-      .interests {
+      .bio-grid,
+      .interest-grid {
         grid-template-columns: 1fr;
       }
+
+      .bio-wide {
+        grid-column: auto;
+      }
+
+      h2 {
+        font-size: 28px;
+      }
     }
+
   </style>
 </head>
 
@@ -156,72 +233,111 @@
 
   <main>
 
-    <section class="intro">
+    <!-- BIOGRAPHY -->
+
+    <section class="section">
       <h2>Biography</h2>
 
-      <p>
-        I am an archaeologist by training, having received my undergraduate
-        degree in Archaeology from the National University of San Marcos
-        (Universidad Nacional Mayor de San Marcos), Peru. I subsequently
-        obtained a Master's degree in Prehistoric Archaeology from the
-        Complutense University of Madrid, Spain, in 2013, followed by a
-        PhD in Anthropology from the University of California, Davis, in 2024.
-      </p>
+      <div class="bio-grid">
 
-      <p>
-        Before joining the University of York, I was a Postdoctoral Research
-        Scholar for Andean Archaeology at Arizona State University.
-        I am currently a Marie Skłodowska-Curie Postdoctoral Fellow at the
-        Department of Archaeology, University of York.
-      </p>
+        <article class="bio-card">
+          <h3>Academic Background</h3>
+          <ul>
+            <li>
+              <strong>BA in Archaeology</strong><br>
+              National University of San Marcos, Peru.
+            </li>
+            <li>
+              <strong>MA in Prehistoric Archaeology (2013)</strong><br>
+              Complutense University of Madrid, Spain.
+            </li>
+            <li>
+              <strong>PhD in Anthropology (2024)</strong><br>
+              University of California, Davis, USA.
+            </li>
+          </ul>
+        </article>
 
-      <p>
-        My research focuses on ancient Andean societies, particularly the
-        relationships between foodways, social differentiation, and the
-        emergence of social complexity. I combine archaeological fieldwork
-        with scientific approaches to investigate past economies, diets,
-        and social organisation.
-      </p>
+        <article class="bio-card">
+          <h3>Academic Appointments</h3>
+          <ul>
+            <li>
+              <strong>Marie Skłodowska-Curie Postdoctoral Fellow</strong><br>
+              Department of Archaeology, University of York, UK.
+            </li>
+            <li>
+              <strong>Postdoctoral Research Scholar for Andean Archaeology</strong><br>
+              Arizona State University, USA.
+            </li>
+          </ul>
+        </article>
+
+        <article class="bio-card bio-wide">
+          <h3>Research Profile</h3>
+          <p>
+            My research explores ancient Andean societies, focusing on
+            foodways, social differentiation, and the emergence of social
+            complexity. I combine archaeological fieldwork and scientific
+            approaches to investigate past economies, diets, and social
+            organisation.
+          </p>
+        </article>
+
+      </div>
     </section>
+
+    <!-- RESEARCH INTERESTS -->
 
     <section class="section">
       <h2>Research Interests</h2>
 
-      <div class="interests">
-        <div class="interest">Andean Archaeology and Ancient Societies</div>
-        <div class="interest">Foodways, Diet and Social Inequality</div>
-        <div class="interest">Emergence of Social Complexity</div>
-        <div class="interest">Biomolecular and Archaeological Science</div>
+      <div class="interest-grid">
+
+        <div class="interest-card">
+          Andean Archaeology and Ancient Societies
+        </div>
+
+        <div class="interest-card">
+          Foodways, Diet and Social Inequality
+        </div>
+
+        <div class="interest-card">
+          Emergence of Social Complexity
+        </div>
+
+        <div class="interest-card">
+          Biomolecular and Archaeological Science
+        </div>
+
       </div>
     </section>
 
-    
-<section class="section">
-  <h2>Methods Expertise</h2>
+    <!-- METHODS EXPERTISE -->
 
-  <p class="intro">
-    I have extensive experience in archaeological fieldwork, including
-    regional surveys and large-scale area excavations across the Andes.
-    My research also draws on a range of archaeological science
-    techniques, including stable isotope analysis, organic residue
-    analysis, and compositional characterisation using X-ray
-    fluorescence (XRF) and laser ablation mass spectrometry (LA-MS).
-  </p>
+    <section class="section">
+      <h2>Methods Expertise</h2>
 
-  <p class="intro">
-    In addition, I use Geographic Information Systems (GIS) to
-    investigate spatial patterns and archaeological landscapes.
-    My analytical work incorporates statistical and computational
-    approaches, particularly using R, for quantitative data analysis,
-    statistical modelling, and data visualisation.
-  </p>
-</section>
+      <div class="methods-box">
 
-      <h2>Current Position</h2>
-      <p class="intro">
-        Marie Skłodowska-Curie Postdoctoral Fellow<br>
-        BioArCh · Department of Archaeology · University of York, UK
-      </p>
+        <p>
+          I have extensive experience in archaeological fieldwork,
+          including regional surveys and large-scale area excavations
+          across the Andes. My research also draws on a range of
+          archaeological science techniques, including stable isotope
+          analysis, organic residue analysis, and compositional
+          characterisation using X-ray fluorescence (XRF) and
+          laser ablation mass spectrometry (LA-MS).
+        </p>
+
+        <p>
+          In addition, I use Geographic Information Systems (GIS)
+          to investigate spatial patterns and archaeological landscapes.
+          My analytical work incorporates statistical and computational
+          approaches, particularly using R, for quantitative data
+          analysis, statistical modelling, and data visualisation.
+        </p>
+
+      </div>
     </section>
 
   </main>
