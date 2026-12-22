@@ -16,11 +16,8 @@
     :root {
       --gold: #c49a50;
       --dark: #20251f;
-      --paper: #f5f1e8;
       --text: #34372f;
-      --muted: #686b61;
       --white: #fffdf8;
-      --line: #ded8ca;
     }
 
     * {
@@ -32,14 +29,18 @@
     }
 
     body {
-  margin: 0;
-  font-family: 'DM Sans', sans-serif;
-  color: var(--text);
-  background:
-    linear-gradient(rgba(25, 29, 23, 0.72), rgba(25, 29, 23, 0.82)),
-    url('kaillachuro.jpg') center center / cover fixed;
-  line-height: 1.75;
-}
+      margin: 0;
+      font-family: 'DM Sans', sans-serif;
+      color: var(--text);
+      line-height: 1.75;
+
+      background:
+        linear-gradient(
+          rgba(25, 29, 23, 0.72),
+          rgba(25, 29, 23, 0.82)
+        ),
+        url('kaillachuro.jpg') center center / cover fixed;
+    }
 
     /* HEADER */
 
@@ -47,8 +48,12 @@
       min-height: 265px;
       padding: 48px 8%;
       color: white;
+
       background:
-        linear-gradient(rgba(24,29,23,.72), rgba(24,29,23,.82)),
+        linear-gradient(
+          rgba(24, 29, 23, 0.65),
+          rgba(24, 29, 23, 0.72)
+        ),
         url('kaillachuro.jpg') center 45% / cover no-repeat;
     }
 
@@ -104,8 +109,9 @@
       font-family: 'Playfair Display', serif;
       font-size: 32px;
       font-weight: 600;
-      color: var(--dark);
+      color: white;
       margin: 0 0 25px;
+      text-shadow: 0 2px 8px rgba(0,0,0,.4);
     }
 
     h3 {
@@ -123,11 +129,12 @@
       gap: 20px;
     }
 
-    .methods-box {
-  background: rgba(255, 253, 248, 0.94);
-  padding: 30px;
-  border-left: 4px solid var(--gold);
-}
+    .bio-card {
+      background: rgba(255, 253, 248, 0.94);
+      padding: 25px;
+      border-left: 4px solid var(--gold);
+      box-shadow: 0 3px 12px rgba(0,0,0,.12);
+    }
 
     .bio-card ul {
       padding-left: 20px;
@@ -161,19 +168,21 @@
     }
 
     .interest-card {
-      background: var(--white);
+      background: rgba(255, 253, 248, 0.94);
       padding: 22px 24px;
       border-left: 4px solid var(--gold);
       font-size: 15px;
       font-weight: 500;
+      box-shadow: 0 3px 12px rgba(0,0,0,.12);
     }
 
     /* METHODS */
 
     .methods-box {
-      background: var(--white);
+      background: rgba(255, 253, 248, 0.94);
       padding: 30px;
       border-left: 4px solid var(--gold);
+      box-shadow: 0 3px 12px rgba(0,0,0,.12);
     }
 
     .methods-box p {
@@ -191,12 +200,18 @@
     footer {
       padding: 25px;
       text-align: center;
-      background: var(--dark);
+      background: rgba(25, 29, 23, 0.95);
       color: #ddd8ca;
       font-size: 13px;
     }
 
+    /* MOBILE */
+
     @media (max-width: 700px) {
+      body {
+        background-attachment: scroll;
+      }
+
       .top {
         padding: 40px 25px;
       }
@@ -245,7 +260,7 @@
           <h3>Academic Background</h3>
           <ul>
             <li>
-              <strong>BA in Social Sciences (Lic. in Archaeology)</strong><br>
+              <strong>BA in Archaeology</strong><br>
               National University of San Marcos, Peru.
             </li>
             <li>
@@ -349,4 +364,3 @@
 
 </body>
 </html>
-
