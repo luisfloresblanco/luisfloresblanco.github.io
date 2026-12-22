@@ -1,1 +1,337 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Research Projects | Luis Flores-Blanco</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --gold: #d6ae61;
+  --white: #fffdf8;
+  --dark: rgba(25,25,21,.78);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  color: #292820;
+  background: #292820;
+}
+
+.page-header {
+  min-height: 300px;
+  padding: 65px 8%;
+  color: var(--white);
+  background:
+    linear-gradient(rgba(20,20,17,.55), rgba(20,20,17,.65)),
+    url('kaillachuro.jpg') center 48% / cover no-repeat;
+}
+
+.page-header h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(38px, 5vw, 58px);
+  font-weight: 500;
+}
+
+.page-header p {
+  margin-top: 15px;
+  font-size: 17px;
+}
+
+.back-link {
+  display: inline-block;
+  margin-top: 28px;
+  padding: 11px 18px;
+  border: 1px solid var(--gold);
+  border-radius: 5px;
+  color: white;
+  text-decoration: none;
+  background: rgba(20,20,17,.4);
+  transition: .25s;
+}
+
+.back-link:hover {
+  background: var(--gold);
+  color: #292820;
+}
+
+main {
+  min-height: 70vh;
+  padding: 65px 8%;
+  background:
+    linear-gradient(rgba(248,246,239,.94), rgba(248,246,239,.94)),
+    url('kaillachuro.jpg') center / cover fixed;
+}
+
+.intro {
+  max-width: 850px;
+  margin-bottom: 40px;
+  font-size: 16px;
+  line-height: 1.8;
+  color: #514e45;
+}
+
+.projects {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+  max-width: 1150px;
+}
+
+.project-card {
+  background: rgba(255,253,248,.97);
+  border-left: 5px solid var(--gold);
+  padding: 30px;
+  box-shadow: 0 4px 15px rgba(0,0,0,.06);
+  transition: .25s;
+}
+
+.project-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 22px rgba(0,0,0,.1);
+}
+
+.project-number {
+  color: #a17b35;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  margin-bottom: 12px;
+}
+
+.project-card h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 27px;
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: #292820;
+}
+
+.project-period {
+  color: #8c713d;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: .5px;
+  margin-bottom: 17px;
+}
+
+.project-card p {
+  color: #514e45;
+  font-size: 15px;
+  line-height: 1.8;
+  margin-bottom: 13px;
+}
+
+.project-role {
+  padding-top: 12px;
+  border-top: 1px solid rgba(0,0,0,.1);
+  font-size: 14px;
+}
+
+.project-role strong {
+  color: #292820;
+}
+
+.project-link {
+  display: inline-block;
+  margin-top: 8px;
+  color: #806027;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.project-link:hover {
+  text-decoration: underline;
+}
+
+footer {
+  padding: 22px 8%;
+  text-align: right;
+  color: rgba(255,255,255,.8);
+  font-size: 12px;
+  background: #292820;
+}
+
+@media (max-width: 750px) {
+  .page-header {
+    padding: 45px 6%;
+  }
+
+  main {
+    padding: 40px 6%;
+  }
+
+  .projects {
+    grid-template-columns: 1fr;
+  }
+
+  .project-card {
+    padding: 24px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header class="page-header">
+  <h1>Research Projects</h1>
+  <p>Archaeological research across the Andes</p>
+  <a class="back-link" href="index.html">← Back to Home</a>
+</header>
+
+<main>
+
+  <p class="intro">
+    My research combines archaeological fieldwork and scientific approaches
+    to investigate long-term social, economic, and technological
+    transformations in the Andes. These projects explore different aspects
+    of ancient landscapes, subsistence practices, monumentality, and
+    the emergence of social complexity.
+  </p>
+
+  <section class="projects">
+
+    <article class="project-card">
+      <div class="project-number">01 · CURRENT PROJECT</div>
+      <h2>FOODPOWER</h2>
+      <div class="project-period">2026–2028 · University of York, UK</div>
+
+      <p>
+        <strong>Foodways to Power: Diet and Inequality in the Titicaca Basin,
+        South-Central Andes.</strong>
+      </p>
+
+      <p>
+        This project investigates the sociopolitical roots of food
+        inequality in ancient Andean societies. It examines how access
+        to particular foods and dietary practices became socially
+        differentiated during the emergence of increasingly complex
+        societies.
+      </p>
+
+      <p>
+        The research combines stable isotope analysis, organic residue
+        analysis, proteomics, and other biomolecular and archaeological
+        approaches to reconstruct ancient foodways.
+      </p>
+
+      <div class="project-role">
+        <strong>Role:</strong> Project Leader · Marie Skłodowska-Curie
+        Postdoctoral Fellow
+      </div>
+
+      <a class="project-link"
+         href="https://foodpower-andes.org"
+         target="_blank" rel="noopener noreferrer">
+        Visit project website ↗
+      </a>
+    </article>
+
+
+    <article class="project-card">
+      <div class="project-number">02 · ANDEAN ARCHAEOLOGY</div>
+      <h2>Kaillachuro</h2>
+      <div class="project-period">5,300–3,000 BP · Lake Titicaca Basin, Peru</div>
+
+      <p>
+        Research at Kaillachuro investigates the development of early
+        monumental architecture and changing forms of social organization
+        among hunter-gatherer and early farming communities in the
+        Titicaca Basin.
+      </p>
+
+      <p>
+        Through archaeological survey, excavation, and material analyses,
+        this research explores how communities constructed monumental
+        spaces and developed new forms of social interaction before the
+        emergence of institutionalized political hierarchy.
+      </p>
+
+      <div class="project-role">
+        <strong>Role:</strong> Principal Investigator · Archaeological
+        research and excavations
+      </div>
+
+      <a class="project-link"
+         href="https://doi.org/10.15184/aqy.2025.40"
+         target="_blank" rel="noopener noreferrer">
+        Read the Antiquity article ↗
+      </a>
+    </article>
+
+
+    <article class="project-card">
+      <div class="project-number">03 · FIELDWORK AND LANDSCAPES</div>
+      <h2>Ramis Basin Archaeological Project</h2>
+      <div class="project-period">2007–2008 · Puno, Peru</div>
+
+      <p>
+        This research investigated Archaic and Formative period
+        archaeological sites in the Ramis Basin, in the northern
+        Lake Titicaca region.
+      </p>
+
+      <p>
+        The project combined regional archaeological survey with
+        targeted excavations to document settlement patterns,
+        early architecture, subsistence practices, and the development
+        of complex societies in the highlands.
+      </p>
+
+      <div class="project-role">
+        <strong>Role:</strong> Co-Principal Investigator · Regional survey
+        and archaeological excavations
+      </div>
+    </article>
+
+
+    <article class="project-card">
+      <div class="project-number">04 · FORMATIVE PERIOD</div>
+      <h2>El Pacifico</h2>
+      <div class="project-period">2016 · Lima, Peru</div>
+
+      <p>
+        The El Pacifico project focused on a Formative period
+        archaeological site in the central Peruvian coast.
+        It investigated early architecture, settlement organization,
+        and the construction of monumental landscapes.
+      </p>
+
+      <p>
+        This research contributes to understanding the development
+        of early ceremonial and social practices in the Central Andes,
+        and provides a comparative perspective beyond the Lake
+        Titicaca region.
+      </p>
+
+      <div class="project-role">
+        <strong>Role:</strong> Principal Investigator · Archaeological
+        research project
+      </div>
+    </article>
+
+  </section>
+
+</main>
+
+<footer>
+  © Luis Flores-Blanco
+</footer>
+
+</body>
+</html>
+
