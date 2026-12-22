@@ -1,1 +1,214 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="About Luis Flores-Blanco, Andean archaeologist and Marie Skłodowska-Curie Postdoctoral Fellow at the University of York.">
+
+  <title>About Me | Luis Flores-Blanco</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --gold: #d6ad58;
+      --dark: #20251f;
+      --paper: #f5f1e8;
+      --text: #33372f;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'DM Sans', sans-serif;
+      color: var(--text);
+      background: var(--paper);
+    }
+
+    .top {
+      min-height: 270px;
+      padding: 55px 8%;
+      color: white;
+      background:
+        linear-gradient(rgba(24, 29, 23, .72), rgba(24, 29, 23, .78)),
+        url('kaillachuro.jpg') center 45% / cover;
+    }
+
+    .top h1 {
+      margin: 0;
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(38px, 5vw, 58px);
+      font-weight: 600;
+    }
+
+    .gold-line {
+      width: 110px;
+      height: 4px;
+      margin: 17px 0;
+      background: var(--gold);
+    }
+
+    .top p {
+      margin: 0;
+      font-size: 17px;
+      letter-spacing: .5px;
+    }
+
+    .back {
+      display: inline-block;
+      margin-top: 27px;
+      color: white;
+      text-decoration: none;
+      border: 1px solid var(--gold);
+      padding: 10px 18px;
+      border-radius: 4px;
+      transition: .2s;
+    }
+
+    .back:hover {
+      background: var(--gold);
+      color: var(--dark);
+    }
+
+    main {
+      max-width: 1050px;
+      margin: 55px auto;
+      padding: 0 30px;
+    }
+
+    h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 30px;
+      color: var(--dark);
+      margin-bottom: 22px;
+    }
+
+    .intro {
+      font-size: 17px;
+      line-height: 1.85;
+      max-width: 900px;
+    }
+
+    .intro p {
+      margin-bottom: 20px;
+    }
+
+    .section {
+      margin-top: 55px;
+      padding-top: 30px;
+      border-top: 1px solid #d8d0bf;
+    }
+
+    .interests {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+      margin-top: 25px;
+    }
+
+    .interest {
+      padding: 20px;
+      background: #fffdf8;
+      border-left: 4px solid var(--gold);
+      font-size: 15px;
+      line-height: 1.6;
+    }
+
+    footer {
+      padding: 25px;
+      text-align: center;
+      background: var(--dark);
+      color: #ddd8ca;
+      font-size: 13px;
+    }
+
+    @media (max-width: 650px) {
+      .top {
+        padding: 40px 25px;
+      }
+
+      main {
+        margin: 35px auto;
+        padding: 0 22px;
+      }
+
+      .interests {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header class="top">
+    <h1>About Me</h1>
+    <div class="gold-line"></div>
+    <p>Andean Archaeologist · Archaeological Science</p>
+    <a class="back" href="index.html">← Back to Home</a>
+  </header>
+
+  <main>
+
+    <section class="intro">
+      <h2>Biography</h2>
+
+      <p>
+        I am an archaeologist by training, having received my undergraduate
+        degree in Archaeology from the National University of San Marcos
+        (Universidad Nacional Mayor de San Marcos), Peru. I subsequently
+        obtained a Master's degree in Prehistoric Archaeology from the
+        Complutense University of Madrid, Spain, in 2013, followed by a
+        PhD in Anthropology from the University of California, Davis, in 2024.
+      </p>
+
+      <p>
+        Before joining the University of York, I was a Postdoctoral Research
+        Scholar for Andean Archaeology at Arizona State University.
+        I am currently a Marie Skłodowska-Curie Postdoctoral Fellow at the
+        Department of Archaeology, University of York.
+      </p>
+
+      <p>
+        My research focuses on ancient Andean societies, particularly the
+        relationships between foodways, social differentiation, and the
+        emergence of social complexity. I combine archaeological fieldwork
+        with scientific approaches to investigate past economies, diets,
+        and social organisation.
+      </p>
+    </section>
+
+    <section class="section">
+      <h2>Research Interests</h2>
+
+      <div class="interests">
+        <div class="interest">Andean Archaeology and Ancient Societies</div>
+        <div class="interest">Foodways, Diet and Social Inequality</div>
+        <div class="interest">Emergence of Social Complexity</div>
+        <div class="interest">Biomolecular and Archaeological Science</div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Current Position</h2>
+      <p class="intro">
+        Marie Skłodowska-Curie Postdoctoral Fellow<br>
+        BioArCh · Department of Archaeology · University of York, UK
+      </p>
+    </section>
+
+  </main>
+
+  <footer>
+    © Luis Flores-Blanco · Andean Archaeologist
+  </footer>
+
+</body>
+</html>
+
