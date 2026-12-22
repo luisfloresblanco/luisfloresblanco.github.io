@@ -159,13 +159,25 @@ body {
 }
 
 .portrait img {
-  width: min(100%, 330px);
-  max-height: 470px;
+  width: min(100%, 430px);
+  max-height: 560px;
   object-fit: cover;
   object-position: center;
-  border-radius: 5px;
-  border: 2px solid rgba(255,255,255,.6);
-  box-shadow: 0 12px 35px rgba(0,0,0,.35);
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+
+  -webkit-mask-image: radial-gradient(
+    ellipse 78% 82% at center,
+    black 65%,
+    transparent 100%
+  );
+
+  mask-image: radial-gradient(
+    ellipse 78% 82% at center,
+    black 65%,
+    transparent 100%
+  );
 }
 
 .footer {
@@ -246,6 +258,7 @@ body {
       <h1>Luis Flores-Blanco, PhD</h1>
       <p class="role">Andean Archaeologist</p>
       <p class="affiliation">
+        Marie Curie Postdoctoral Fellow
         BioArCh · Department of Archaeology · University of York · UK
       </p>
 
