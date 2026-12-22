@@ -4,266 +4,189 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Luis Flores-Blanco — Andean archaeologist researching social complexity, foodways and archaeological science.">
-  <title>Luis Flores-Blanco | Andean Archaeologist</title>
+
+  <title>Luis Flores-Blanco, PhD | Andean Archaeologist</title>
+
+  <meta name="description" content="Personal academic website of Luis Flores-Blanco, Andean archaeologist at the University of York.">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
   <style>
-    :root {
-      --background: #f7f6f0;
-      --paper: #fffefa;
-      --green: #536b58;
-      --green-dark: #344b3b;
-      --sage: #e7ebe2;
-      --text: #343a34;
-      --muted: #747970;
-      --line: #e3e4dc;
-    }
-
     * {
-      box-sizing: border-box;
       margin: 0;
       padding: 0;
+      box-sizing: border-box;
     }
 
-    html {
-      scroll-behavior: smooth;
+    html, body {
+      width: 100%;
+      min-height: 100%;
+      font-family: 'Montserrat', sans-serif;
     }
 
     body {
-      background: var(--background);
-      color: var(--text);
-      font-family: "DM Sans", sans-serif;
-      line-height: 1.75;
+      background: #343b32;
     }
 
-    a {
-      color: var(--green);
-      text-decoration: none;
+    .home {
+      min-height: 100vh;
+      min-height: 100svh;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 45px 20px 35px;
+      overflow: hidden;
+      background-image:
+        linear-gradient(
+          rgba(24, 31, 27, 0.48),
+          rgba(24, 31, 27, 0.58)
+        ),
+        url('kaillachuro.webp');
+      background-size: cover;
+      background-position: center center;
+      background-repeat: no-repeat;
+      color: #ffffff;
     }
 
-    a:hover {
-      color: var(--green-dark);
-    }
-
-    .container {
-      width: min(1120px, 88%);
+    .identity {
+      width: 100%;
+      max-width: 850px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
       margin: auto;
     }
 
-    header {
-      background: rgba(247, 246, 240, 0.96);
-      border-bottom: 1px solid var(--line);
-      position: sticky;
-      top: 0;
-      z-index: 10;
+    .name {
+      font-size: clamp(25px, 4vw, 42px);
+      font-weight: 600;
+      letter-spacing: 7px;
+      line-height: 1.4;
+      text-transform: uppercase;
+      margin-bottom: 24px;
+      text-shadow: 0 2px 12px rgba(0,0,0,0.25);
+    }
+
+    .portrait {
+      width: 190px;
+      height: 245px;
+      object-fit: cover;
+      object-position: center 28%;
+      border-radius: 7px;
+      border: 1px solid rgba(255,255,255,0.3);
+      box-shadow: 0 8px 30px rgba(0,0,0,0.3);
+      margin-bottom: 24px;
+    }
+
+    .position {
+      font-size: 13px;
+      font-weight: 400;
+      letter-spacing: 2px;
+      line-height: 1.8;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+
+    .university {
+      font-size: 12px;
+      font-weight: 400;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      line-height: 1.8;
+      margin-bottom: 12px;
+    }
+
+    .location {
+      font-size: 11px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      opacity: 0.9;
     }
 
     .navigation {
-      min-height: 76px;
+      width: min(850px, 100%);
       display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 25px;
-    }
-
-    .logo {
-      font-family: "Playfair Display", serif;
-      font-size: 21px;
-      color: var(--green-dark);
-      white-space: nowrap;
-    }
-
-    nav {
-      display: flex;
+      justify-content: center;
       flex-wrap: wrap;
-      gap: 25px;
+      margin-top: 45px;
+      border: 1px solid rgba(255,255,255,0.75);
+      border-radius: 5px;
+      overflow: hidden;
     }
 
-    nav a {
-      color: var(--text);
-      font-size: 13px;
-      font-weight: 500;
-    }
-
-    nav a:hover {
-      color: var(--green);
-    }
-
-    .hero {
-      padding: 105px 0 100px;
-      display: grid;
-      grid-template-columns: 1.35fr 0.65fr;
-      gap: 75px;
-      align-items: center;
-    }
-
-    .eyebrow {
-      color: var(--green);
-      text-transform: uppercase;
-      letter-spacing: 2px;
-      font-size: 12px;
-      font-weight: 700;
-      margin-bottom: 20px;
-    }
-
-    h1, h2, h3 {
-      font-family: "Playfair Display", serif;
-      font-weight: 500;
-      line-height: 1.2;
-    }
-
-    h1 {
-      color: var(--green-dark);
-      font-size: clamp(43px, 6vw, 68px);
-      margin-bottom: 18px;
-    }
-
-    .subtitle {
-      font-size: 18px;
-      color: var(--muted);
-      margin-bottom: 22px;
-    }
-
-    .hero-description {
-      max-width: 650px;
-      font-size: 15px;
-      margin-bottom: 28px;
-    }
-
-    .affiliation {
-      color: var(--green);
-      font-size: 14px;
-      font-weight: 600;
-    }
-
-    .hero-note {
-      background: var(--sage);
-      padding: 35px;
-      border-radius: 3px;
-      color: var(--green-dark);
-    }
-
-    .hero-note h2 {
-      font-size: 25px;
-      margin-bottom: 15px;
-    }
-
-    .hero-note p {
-      font-size: 14px;
-    }
-
-    .section {
-      padding: 85px 0;
-      border-top: 1px solid var(--line);
-    }
-
-    .section-label {
-      color: var(--green);
-      text-transform: uppercase;
-      letter-spacing: 2px;
+    .navigation a {
+      color: white;
+      text-decoration: none;
+      text-align: center;
+      padding: 17px 22px;
       font-size: 11px;
-      font-weight: 700;
-      margin-bottom: 12px;
+      font-weight: 500;
+      letter-spacing: 1.7px;
+      border-right: 1px solid rgba(255,255,255,0.55);
+      transition: background 0.25s ease;
     }
 
-    h2.section-title {
-      color: var(--green-dark);
-      font-size: 38px;
-      margin-bottom: 30px;
+    .navigation a:last-child {
+      border-right: none;
     }
 
-    .intro {
-      max-width: 780px;
-      font-size: 16px;
+    .navigation a:hover {
+      background: rgba(255,255,255,0.2);
     }
 
-    .research-grid, .project-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 22px;
-      margin-top: 35px;
+    .footer {
+      position: absolute;
+      bottom: 12px;
+      right: 20px;
+      font-size: 9px;
+      letter-spacing: 1px;
+      color: rgba(255,255,255,0.75);
     }
 
-    .item {
-      background: var(--paper);
-      border: 1px solid var(--line);
-      padding: 28px;
-      border-radius: 3px;
-    }
+    @media (max-width: 650px) {
+      .home {
+        padding: 35px 16px 45px;
+      }
 
-    .item h3 {
-      color: var(--green-dark);
-      font-size: 23px;
-      margin-bottom: 12px;
-    }
+      .name {
+        letter-spacing: 3px;
+        font-size: 25px;
+      }
 
-    .item p {
-      color: var(--muted);
-      font-size: 14px;
-    }
+      .portrait {
+        width: 155px;
+        height: 205px;
+      }
 
-    .publication-list {
-      max-width: 900px;
-    }
+      .position, .university {
+        font-size: 10px;
+        letter-spacing: 1.3px;
+      }
 
-    .publication {
-      padding: 22px 0;
-      border-bottom: 1px solid var(--line);
-      font-size: 14px;
-    }
-
-    .publication strong {
-      color: var(--green-dark);
-    }
-
-    .publication a {
-      font-weight: 600;
-    }
-
-    .contact {
-      background: var(--sage);
-      padding: 65px 0;
-    }
-
-    .contact h2 {
-      color: var(--green-dark);
-      font-size: 36px;
-      margin-bottom: 15px;
-    }
-
-    footer {
-      padding: 25px 0;
-      font-size: 12px;
-      color: var(--muted);
-    }
-
-    @media (max-width: 760px) {
       .navigation {
-        padding: 18px 0;
-        align-items: flex-start;
-        flex-direction: column;
+        margin-top: 30px;
+        max-width: 420px;
       }
 
-      nav {
-        gap: 12px 18px;
+      .navigation a {
+        flex: 1 1 33.33%;
+        padding: 14px 8px;
+        font-size: 9px;
+        border-bottom: 1px solid rgba(255,255,255,0.4);
       }
 
-      .hero {
-        padding: 65px 0;
-        grid-template-columns: 1fr;
-        gap: 35px;
+      .navigation a:nth-child(3) {
+        border-right: none;
       }
 
-      .research-grid, .project-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .section {
-        padding: 60px 0;
+      .navigation a:nth-child(4),
+      .navigation a:nth-child(5) {
+        border-bottom: none;
       }
     }
   </style>
@@ -271,222 +194,55 @@
 
 <body>
 
-  <header>
-    <div class="container navigation">
-      <a class="logo" href="#home">Luis Flores-Blanco</a>
-      <nav>
-        <a href="#about">About</a>
-        <a href="#research">Research</a>
-        <a href="#projects">Projects</a>
-        <a href="#publications">Publications</a>
-        <a href="#contact">Contact</a>
-      </nav>
+  <main class="home">
+
+    <div class="identity">
+
+      <h1 class="name">
+        Luis Flores-Blanco, PhD
+      </h1>
+
+      <img
+        class="portrait"
+        src="luis-flores-blanco.png"
+        alt="Luis Flores-Blanco, Andean archaeologist"
+      >
+
+      <p class="position">
+        Marie Skłodowska-Curie Postdoctoral Fellow
+      </p>
+
+      <p class="university">
+        Department of Archaeology · University of York
+      </p>
+
+      <p class="location">
+        BioArCh · United Kingdom
+      </p>
+
     </div>
-  </header>
 
-  <main>
-    <section class="container hero" id="home">
-      <div>
-        <p class="eyebrow">Archaeologist · Researcher</p>
-        <h1>Luis Flores-Blanco</h1>
-        <p class="subtitle">
-          Andean Archaeology · Archaeological Science · Biomolecular Archaeology
-        </p>
-        <p class="hero-description">
-          I am an archaeologist investigating the emergence of social complexity,
-          changing foodways and political organisation in the ancient Andes.
-          My research combines archaeological fieldwork with scientific
-          approaches to understanding past societies.
-        </p>
-        <p class="affiliation">
-          Marie Skłodowska-Curie Postdoctoral Fellow<br>
-          Department of Archaeology · University of York
-        </p>
-      </div>
+    <nav class="navigation">
 
-      <aside class="hero-note">
-        <p class="eyebrow">Current research</p>
-        <h2>Foodways and power in the ancient Andes</h2>
-        <p>
-          Exploring how food, economy and social relationships shaped
-          the development of inequality and political organisation
-          in ancient Andean societies.
-        </p>
-      </aside>
-    </section>
+      <a href="about.html">ABOUT ME</a>
 
-    <section class="section" id="about">
-      <div class="container">
-        <p class="section-label">About</p>
-        <h2 class="section-title">About me</h2>
-        <p class="intro">
-          I am an Andean archaeologist currently based at the University
-          of York, where I hold a Marie Skłodowska-Curie Postdoctoral
-          Fellowship in the Department of Archaeology. I completed my PhD
-          in Anthropology at the University of California, Davis.
-          My work examines long-term transformations in Andean societies,
-          particularly the relationships between subsistence, social
-          organisation and the emergence of complexity.
-        </p>
-      </div>
-    </section>
+      <a href="publications.html">PUBLICATIONS</a>
 
-    <section class="section" id="research">
-      <div class="container">
-        <p class="section-label">Research interests</p>
-        <h2 class="section-title">Research</h2>
-        <p class="intro">
-          My research brings together archaeological, anthropological
-          and scientific perspectives to investigate the diversity
-          and complexity of ancient Andean societies.
-        </p>
+      <a href="research.html">RESEARCH</a>
 
-        <div class="research-grid">
-          <article class="item">
-            <h3>Social complexity and inequality</h3>
-            <p>
-              Investigating the emergence of social differentiation,
-              political organisation and collective institutions
-              in early Andean societies.
-            </p>
-          </article>
+      <a href="projects.html">PROJECTS</a>
 
-          <article class="item">
-            <h3>Foodways and ancient diets</h3>
-            <p>
-              Exploring how subsistence practices, food consumption
-              and changing economies shaped social relationships
-              and political power.
-            </p>
-          </article>
+      <a href="fieldwork.html">FIELDWORK</a>
 
-          <article class="item">
-            <h3>Andean archaeology</h3>
-            <p>
-              Studying long-term cultural transformations across
-              the south-central Andes, with particular attention
-              to the Lake Titicaca Basin.
-            </p>
-          </article>
+      <a href="cv.html">CV</a>
 
-          <article class="item">
-            <h3>Archaeological science</h3>
-            <p>
-              Applying biomolecular and geochemical approaches
-              to investigate past human activities, diets
-              and material culture.
-            </p>
-          </article>
-        </div>
-      </div>
-    </section>
+    </nav>
 
-    <section class="section" id="projects">
-      <div class="container">
-        <p class="section-label">Research projects</p>
-        <h2 class="section-title">Projects</h2>
+    <div class="footer">
+      © Luis Flores-Blanco
+    </div>
 
-        <div class="project-grid">
-          <article class="item">
-            <h3>FOODPOWER</h3>
-            <p>
-              Foodways to Power: investigating the relationships
-              between diet, food practices and social inequality
-              in the ancient Andes.
-            </p>
-            <p style="margin-top:15px">
-              Marie Skłodowska-Curie Postdoctoral Fellowship<br>
-              University of York · 2026–2028
-            </p>
-            <p style="margin-top:12px">
-              <a href="https://foodpower-andes.org" target="_blank">
-                Visit project website →
-              </a>
-            </p>
-          </article>
-
-          <article class="item">
-            <h3>Andean Archaeological Research</h3>
-            <p>
-              Archaeological investigations of early communities,
-              monumental architecture and changing social
-              landscapes in the south-central Andes.
-            </p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="publications">
-      <div class="container">
-        <p class="section-label">Selected work</p>
-        <h2 class="section-title">Selected publications</h2>
-
-        <div class="publication-list">
-          <div class="publication">
-            <strong>Flores-Blanco, L.</strong> (2026).
-            Early Social Complexity Without Institutionalized Hierarchy
-            on the Andean Altiplano, 5300–2800 cal BP.
-            <em>Journal of Archaeological Research.</em>
-            <a href="https://doi.org/10.1007/s10814-026-09225-4" target="_blank">
-              DOI ↗
-            </a>
-          </div>
-
-          <div class="publication">
-            <strong>Flores-Blanco, L. et al.</strong> (2026).
-            Volcanic stone sculptures of were-animals at Tiwanaku.
-            <em>Journal of Archaeological Science: Reports, 73.</em>
-            <a href="https://doi.org/10.1016/j.jasrep.2026.105858" target="_blank">
-              DOI ↗
-            </a>
-          </div>
-
-          <div class="publication">
-            <strong>Flores-Blanco, L. et al.</strong> (2025).
-            Altiplano agricultural origins was a process of economic
-            resilience, not hardship.
-            <em>PLOS ONE, 20(6), e0325626.</em>
-            <a href="https://doi.org/10.1371/journal.pone.0325626" target="_blank">
-              DOI ↗
-            </a>
-          </div>
-
-          <div class="publication">
-            <strong>Flores-Blanco, L. & Aldenderfer, M.</strong> (2025).
-            Kaillachuro: Early Monumental Architecture in the Titicaca
-            Basin, 5000–3500 BP.
-            <em>Antiquity, 99(405).</em>
-            <a href="https://doi.org/10.15184/aqy.2025.40" target="_blank">
-              DOI ↗
-            </a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="contact" id="contact">
-      <div class="container">
-        <p class="section-label">Get in touch</p>
-        <h2>Contact</h2>
-        <p>
-          Department of Archaeology<br>
-          University of York, United Kingdom
-        </p>
-        <p style="margin-top:15px">
-          <a href="https://www.york.ac.uk/archaeology/">
-            Department of Archaeology · University of York →
-          </a>
-        </p>
-      </div>
-    </section>
   </main>
-
-  <footer>
-    <div class="container">
-      © 2026 Luis Flores-Blanco · Academic website
-    </div>
-  </footer>
 
 </body>
 </html>
