@@ -48,26 +48,29 @@ body {
   display: grid;
   grid-template-columns: 1fr 1fr 1fr;
   align-items: center;
-  padding: 55px 4%;
+  padding: 290px 4% 65px;
   gap: 25px;
 }
 
+/* INTRODUCTION */
+
 .intro {
   position: absolute;
-  top: 9%;
+  top: 7%;
   left: 4%;
   z-index: 2;
-  max-width: 650px;
+  max-width: 900px;
 }
 
 .intro h1 {
   font-family: 'Playfair Display', serif;
-  font-size: clamp(34px, 4.2vw, 64px);
+  font-size: clamp(34px, 4vw, 58px);
   font-weight: 500;
   letter-spacing: 1px;
   line-height: 1.15;
   border-bottom: 4px solid var(--gold);
   padding-bottom: 12px;
+  white-space: nowrap;
 }
 
 .role {
@@ -80,7 +83,6 @@ body {
   margin-top: 14px;
   font-size: 15px;
   line-height: 1.7;
-  letter-spacing: 0;
   color: #ffffff;
 }
 
@@ -96,9 +98,11 @@ body {
   opacity: 0.9;
 }
 
+/* CURRICULUM VITAE */
+
 .cv-link {
   display: inline-block;
-  margin-top: 22px;
+  margin-top: 20px;
   padding: 11px 19px;
   border: 2px solid var(--gold);
   border-radius: 5px;
@@ -114,12 +118,13 @@ body {
   color: #25231d;
 }
 
+/* SIDE MENUS */
+
 .menu {
   display: flex;
   flex-direction: column;
   gap: 12px;
   z-index: 2;
-  margin-top: 170px;
 }
 
 .menu.left {
@@ -163,18 +168,19 @@ body {
   letter-spacing: 1px;
 }
 
+/* CENTRAL PHOTOGRAPH */
+
 .portrait {
   grid-column: 2;
   display: flex;
   justify-content: center;
   align-items: center;
   z-index: 1;
-  margin-top: 150px;
 }
 
 .portrait img {
-  width: min(100%, 430px);
-  max-height: 560px;
+  width: min(100%, 460px);
+  max-height: 580px;
   object-fit: cover;
   object-position: center;
   border: none;
@@ -194,6 +200,8 @@ body {
   );
 }
 
+/* FOOTER */
+
 .footer {
   position: absolute;
   bottom: 22px;
@@ -203,12 +211,15 @@ body {
   color: rgba(255,255,255,.85);
 }
 
+/* MOBILE VERSION */
+
 @media (max-width: 850px) {
+
   .content {
     display: flex;
     flex-direction: column;
-    justify-content: center;
-    padding: 35px 6%;
+    justify-content: flex-start;
+    padding: 35px 6% 60px;
     gap: 22px;
   }
 
@@ -217,21 +228,35 @@ body {
     top: auto;
     left: auto;
     width: 100%;
+    max-width: none;
     margin-top: 10px;
   }
 
   .intro h1 {
-    font-size: 36px;
+    font-size: clamp(32px, 7vw, 42px);
+    white-space: normal;
+  }
+
+  .role {
+    font-size: 21px;
+  }
+
+  .affiliation {
+    font-size: 14px;
+  }
+
+  .cv-link {
+    margin-top: 14px;
   }
 
   .portrait {
     order: 2;
-    margin-top: 0;
+    margin-top: 5px;
   }
 
   .portrait img {
-    width: 190px;
-    max-height: 250px;
+    width: 220px;
+    max-height: 280px;
   }
 
   .menu {
@@ -254,10 +279,21 @@ body {
     min-height: 55px;
     font-size: 12px;
     padding: 10px;
+    gap: 9px;
   }
 
   .footer {
     display: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .menu {
+    grid-template-columns: 1fr;
+  }
+
+  .portrait img {
+    width: 190px;
   }
 }
 </style>
@@ -269,30 +305,43 @@ body {
   <div class="content">
 
     <header class="intro">
+
       <h1>Luis Flores-Blanco, PhD</h1>
+
       <p class="role">Andean Archaeologist</p>
+
       <p class="affiliation">
-  <span class="position">Marie Skłodowska-Curie Postdoctoral Fellow</span>
-  <span class="institution">BioArCh · Department of Archaeology · University of York · UK</span>
-</p>
+        <span class="position">
+          Marie Skłodowska-Curie Postdoctoral Fellow
+        </span>
+        <span class="institution">
+          BioArCh · Department of Archaeology · University of York · UK
+        </span>
+      </p>
 
       <a class="cv-link"
          href="documents/Luis_Flores_Blanco_CV.pdf"
-         target="_blank">
+         target="_blank"
+         rel="noopener noreferrer">
         Curriculum Vitae
       </a>
+
     </header>
 
     <nav class="menu left" aria-label="Main navigation">
+
       <a href="about.html">
         <span class="number">01</span> ABOUT ME
       </a>
+
       <a href="projects.html">
         <span class="number">02</span> PROJECTS
       </a>
+
       <a href="grants.html">
         <span class="number">03</span> GRANTS
       </a>
+
     </nav>
 
     <div class="portrait">
@@ -301,15 +350,19 @@ body {
     </div>
 
     <nav class="menu right" aria-label="Research navigation">
+
       <a href="publications.html">
         <span class="number">04</span> PUBLICATIONS
       </a>
+
       <a href="fieldwork.html">
         <span class="number">05</span> FIELDWORK
       </a>
+
       <a href="laboratory.html">
         <span class="number">06</span> LABORATORY
       </a>
+
     </nav>
 
     <footer class="footer">
