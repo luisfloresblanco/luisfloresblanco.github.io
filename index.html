@@ -2,244 +2,295 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>Luis Flores-Blanco, PhD | Andean Archaeologist</title>
+<title>Luis Flores-Blanco | Andean Archaeologist</title>
 
-  <meta name="description" content="Personal academic website of Luis Flores-Blanco, Andean archaeologist at the University of York.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --gold: #d6ae61;
+  --white: #fffdf8;
+  --dark: rgba(25, 25, 21, 0.76);
+}
 
-  <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
 
-    html, body {
-      width: 100%;
-      min-height: 100%;
-      font-family: 'Montserrat', sans-serif;
-    }
+body {
+  font-family: 'DM Sans', sans-serif;
+  color: var(--white);
+  background: #292820;
+}
 
-    body {
-      background: #343b32;
-    }
+.hero {
+  min-height: 100vh;
+  position: relative;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  background:
+    linear-gradient(rgba(20,20,17,.35), rgba(20,20,17,.48)),
+    url('kaillachuro.jpg') center center / cover no-repeat;
+}
 
-    .home {
-      min-height: 100vh;
-      min-height: 100svh;
-      position: relative;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      padding: 45px 20px 35px;
-      overflow: hidden;
-      background-image:
-        linear-gradient(
-          rgba(24, 31, 27, 0.48),
-          rgba(24, 31, 27, 0.58)
-        ),
-        url('kaillachuro.jpg');
-      background-size: cover;
-      background-position: center center;
-      background-repeat: no-repeat;
-      color: #ffffff;
-    }
+.content {
+  width: 100%;
+  min-height: 100vh;
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  align-items: center;
+  padding: 55px 4%;
+  gap: 25px;
+}
 
-    .identity {
-      width: 100%;
-      max-width: 850px;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      text-align: center;
-      margin: auto;
-    }
+.intro {
+  position: absolute;
+  top: 9%;
+  left: 4%;
+  z-index: 2;
+  max-width: 650px;
+}
 
-    .name {
-      font-size: clamp(25px, 4vw, 42px);
-      font-weight: 600;
-      letter-spacing: 7px;
-      line-height: 1.4;
-      text-transform: uppercase;
-      margin-bottom: 24px;
-      text-shadow: 0 2px 12px rgba(0,0,0,0.25);
-    }
+.intro h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(34px, 4.2vw, 64px);
+  font-weight: 500;
+  letter-spacing: 1px;
+  line-height: 1.15;
+  border-bottom: 4px solid var(--gold);
+  padding-bottom: 12px;
+}
 
-    .portrait {
-      width: 190px;
-      height: 245px;
-      object-fit: cover;
-      object-position: center 28%;
-      border-radius: 7px;
-      border: 1px solid rgba(255,255,255,0.3);
-      box-shadow: 0 8px 30px rgba(0,0,0,0.3);
-      margin-bottom: 24px;
-    }
+.role {
+  font-size: clamp(19px, 2vw, 30px);
+  font-style: italic;
+  margin-top: 15px;
+}
 
-    .position {
-      font-size: 13px;
-      font-weight: 400;
-      letter-spacing: 2px;
-      line-height: 1.8;
-      text-transform: uppercase;
-      margin-bottom: 10px;
-    }
+.affiliation {
+  font-size: 15px;
+  margin-top: 12px;
+  letter-spacing: .3px;
+}
 
-    .university {
-      font-size: 12px;
-      font-weight: 400;
-      letter-spacing: 2px;
-      text-transform: uppercase;
-      line-height: 1.8;
-      margin-bottom: 12px;
-    }
+.cv-link {
+  display: inline-block;
+  margin-top: 22px;
+  padding: 11px 19px;
+  border: 2px solid var(--gold);
+  border-radius: 5px;
+  color: var(--white);
+  text-decoration: none;
+  font-weight: 600;
+  background: rgba(20,20,17,.5);
+  transition: .25s;
+}
 
-    .location {
-      font-size: 11px;
-      letter-spacing: 2px;
-      text-transform: uppercase;
-      opacity: 0.9;
-    }
+.cv-link:hover {
+  background: var(--gold);
+  color: #25231d;
+}
 
-    .navigation {
-      width: min(850px, 100%);
-      display: flex;
-      justify-content: center;
-      flex-wrap: wrap;
-      margin-top: 45px;
-      border: 1px solid rgba(255,255,255,0.75);
-      border-radius: 5px;
-      overflow: hidden;
-    }
+.menu {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  z-index: 2;
+  margin-top: 170px;
+}
 
-    .navigation a {
-      color: white;
-      text-decoration: none;
-      text-align: center;
-      padding: 17px 22px;
-      font-size: 11px;
-      font-weight: 500;
-      letter-spacing: 1.7px;
-      border-right: 1px solid rgba(255,255,255,0.55);
-      transition: background 0.25s ease;
-    }
+.menu.left {
+  grid-column: 1;
+  align-items: flex-start;
+}
 
-    .navigation a:last-child {
-      border-right: none;
-    }
+.menu.right {
+  grid-column: 3;
+  align-items: flex-end;
+}
 
-    .navigation a:hover {
-      background: rgba(255,255,255,0.2);
-    }
+.menu a {
+  width: min(100%, 275px);
+  min-height: 62px;
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  padding: 13px 18px;
+  color: var(--white);
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: .7px;
+  background: var(--dark);
+  border: 1px solid rgba(214,174,97,.8);
+  border-left: 5px solid var(--gold);
+  border-radius: 6px;
+  transition: .25s;
+}
 
-    .footer {
-      position: absolute;
-      bottom: 12px;
-      right: 20px;
-      font-size: 9px;
-      letter-spacing: 1px;
-      color: rgba(255,255,255,0.75);
-    }
+.menu a:hover {
+  background: rgba(214,174,97,.9);
+  color: #24231e;
+  transform: translateX(5px);
+}
 
-    @media (max-width: 650px) {
-      .home {
-        padding: 35px 16px 45px;
-      }
+.menu .number {
+  color: var(--gold);
+  font-size: 13px;
+  letter-spacing: 1px;
+}
 
-      .name {
-        letter-spacing: 3px;
-        font-size: 25px;
-      }
+.portrait {
+  grid-column: 2;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1;
+  margin-top: 150px;
+}
 
-      .portrait {
-        width: 155px;
-        height: 205px;
-      }
+.portrait img {
+  width: min(100%, 330px);
+  max-height: 470px;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 5px;
+  border: 2px solid rgba(255,255,255,.6);
+  box-shadow: 0 12px 35px rgba(0,0,0,.35);
+}
 
-      .position, .university {
-        font-size: 10px;
-        letter-spacing: 1.3px;
-      }
+.footer {
+  position: absolute;
+  bottom: 22px;
+  right: 4%;
+  font-size: 12px;
+  letter-spacing: .5px;
+  color: rgba(255,255,255,.85);
+}
 
-      .navigation {
-        margin-top: 30px;
-        max-width: 420px;
-      }
+@media (max-width: 850px) {
+  .content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 35px 6%;
+    gap: 22px;
+  }
 
-      .navigation a {
-        flex: 1 1 33.33%;
-        padding: 14px 8px;
-        font-size: 9px;
-        border-bottom: 1px solid rgba(255,255,255,0.4);
-      }
+  .intro {
+    position: relative;
+    top: auto;
+    left: auto;
+    width: 100%;
+    margin-top: 10px;
+  }
 
-      .navigation a:nth-child(3) {
-        border-right: none;
-      }
+  .intro h1 {
+    font-size: 36px;
+  }
 
-      .navigation a:nth-child(4),
-      .navigation a:nth-child(5) {
-        border-bottom: none;
-      }
-    }
-  </style>
+  .portrait {
+    order: 2;
+    margin-top: 0;
+  }
+
+  .portrait img {
+    width: 190px;
+    max-height: 250px;
+  }
+
+  .menu {
+    order: 3;
+    margin-top: 0;
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+
+  .menu.left,
+  .menu.right {
+    grid-column: auto;
+    align-items: stretch;
+  }
+
+  .menu a {
+    width: 100%;
+    min-height: 55px;
+    font-size: 12px;
+    padding: 10px;
+  }
+
+  .footer {
+    display: none;
+  }
+}
+</style>
 </head>
 
 <body>
 
-  <main class="home">
+<main class="hero">
+  <div class="content">
 
-    <div class="identity">
-
-      <h1 class="name">
-        Luis Flores-Blanco, PhD
-      </h1>
-
-      <img
-        class="portrait"
-        src="luis-flores-blanco.png"
-        alt="Luis Flores-Blanco, Andean archaeologist"
-      >
-
-      <p class="position">
-        Marie Curie Postdoctoral Fellow
-      </p>
-
-      <p class="university">
+    <header class="intro">
+      <h1>Luis Flores-Blanco, PhD</h1>
+      <p class="role">Andean Archaeologist</p>
+      <p class="affiliation">
         BioArCh · Department of Archaeology · University of York · UK
       </p>
 
-    </div>
+      <a class="cv-link"
+         href="documents/Luis_Flores_Blanco_CV.pdf"
+         target="_blank">
+        Curriculum Vitae
+      </a>
+    </header>
 
-    <nav class="navigation">
-
-      <a href="about.html">ABOUT ME</a>
-
-      <a href="publications.html">PUBLICATIONS</a>
-
-      <a href="research.html">RESEARCH</a>
-
-      <a href="projects.html">PROJECTS</a>
-
-      <a href="fieldwork.html">FIELDWORK</a>
-
-      <a href="cv.html">CV</a>
-
+    <nav class="menu left" aria-label="Main navigation">
+      <a href="about.html">
+        <span class="number">01</span> ABOUT ME
+      </a>
+      <a href="projects.html">
+        <span class="number">02</span> PROJECTS
+      </a>
+      <a href="grants.html">
+        <span class="number">03</span> GRANTS
+      </a>
     </nav>
 
-    <div class="footer">
-      © Luis Flores-Blanco
+    <div class="portrait">
+      <img src="luis-flores-blanco.png"
+           alt="Luis Flores-Blanco at an archaeological excavation">
     </div>
 
-  </main>
+    <nav class="menu right" aria-label="Research navigation">
+      <a href="publications.html">
+        <span class="number">04</span> PUBLICATIONS
+      </a>
+      <a href="fieldwork.html">
+        <span class="number">05</span> FIELDWORK
+      </a>
+      <a href="laboratory.html">
+        <span class="number">06</span> LABORATORY
+      </a>
+    </nav>
+
+    <footer class="footer">
+      © Luis Flores-Blanco
+    </footer>
+
+  </div>
+</main>
 
 </body>
 </html>
-
