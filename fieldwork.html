@@ -1,1 +1,279 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fieldwork | Luis Flores-Blanco</title>
 
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Georgia, 'Times New Roman', serif;
+            background:
+                linear-gradient(rgba(30, 34, 27, 0.68), rgba(30, 34, 27, 0.78)),
+                url('kaillachuro.jpg') center center / cover fixed;
+            color: #33352d;
+        }
+
+        .page {
+            min-height: 100vh;
+            padding: 55px 7% 80px;
+        }
+
+        header {
+            max-width: 1050px;
+            margin: 0 auto 45px;
+            color: #f8f5ec;
+        }
+
+        .back-link {
+            display: inline-block;
+            color: #e0c58b;
+            text-decoration: none;
+            font-family: Arial, sans-serif;
+            font-size: 14px;
+            margin-bottom: 28px;
+        }
+
+        .back-link:hover {
+            text-decoration: underline;
+        }
+
+        h1 {
+            font-size: 43px;
+            font-weight: normal;
+            margin: 0 0 12px;
+            letter-spacing: 1px;
+        }
+
+        .subtitle {
+            font-family: Arial, sans-serif;
+            font-size: 16px;
+            color: #e6e0d2;
+            line-height: 1.6;
+            max-width: 700px;
+        }
+
+        .projects {
+            max-width: 1050px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+        }
+
+        .project {
+            display: grid;
+            grid-template-columns: 300px 1fr;
+            background: rgba(248, 246, 239, 0.95);
+            border: 1px solid rgba(214, 174, 97, 0.65);
+            border-radius: 5px;
+            overflow: hidden;
+            min-height: 210px;
+        }
+
+        .project-image {
+            width: 100%;
+            height: 100%;
+            min-height: 210px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .project-content {
+            padding: 27px 32px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .project h2 {
+            margin: 0 0 8px;
+            color: #75613d;
+            font-size: 23px;
+            font-weight: normal;
+            letter-spacing: 1px;
+        }
+
+        .project-subtitle {
+            font-family: Arial, sans-serif;
+            font-size: 13px;
+            font-weight: bold;
+            color: #777466;
+            margin: 0 0 13px;
+        }
+
+        .project-description {
+            font-family: Arial, sans-serif;
+            font-size: 14px;
+            line-height: 1.7;
+            color: #494a42;
+            margin: 0 0 16px;
+        }
+
+        .project-link {
+            font-family: Arial, sans-serif;
+            font-size: 13px;
+            font-weight: bold;
+            color: #a18445;
+            text-decoration: none;
+            letter-spacing: 0.3px;
+        }
+
+        .project-link:hover {
+            color: #6d5630;
+            text-decoration: underline;
+        }
+
+        footer {
+            max-width: 1050px;
+            margin: 45px auto 0;
+            color: #e6e0d2;
+            font-family: Arial, sans-serif;
+            font-size: 12px;
+            text-align: center;
+        }
+
+        @media (max-width: 700px) {
+            .page {
+                padding: 35px 5% 55px;
+            }
+
+            h1 {
+                font-size: 34px;
+            }
+
+            .project {
+                grid-template-columns: 1fr;
+            }
+
+            .project-image {
+                height: 220px;
+                min-height: 220px;
+            }
+
+            .project-content {
+                padding: 23px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <main class="page">
+
+        <header>
+            <a class="back-link" href="index.html">← Back to Home</a>
+
+            <h1>Fieldwork</h1>
+
+            <p class="subtitle">
+                Archaeological fieldwork across the Andes, exploring ancient
+                landscapes, architecture, settlement patterns and social change.
+            </p>
+        </header>
+
+        <section class="projects">
+
+            <article class="project">
+                <img class="project-image"
+                     src="images/kaillachuro2.JPG"
+                     alt="Archaeological landscape at Kaillachuro">
+
+                <div class="project-content">
+                    <h2>KAILLACHURO</h2>
+                    <p class="project-subtitle">
+                        Archaeological Excavations & Early Monumental Architecture
+                    </p>
+                    <p class="project-description">
+                        Archaeological research at Kaillachuro in the Lake
+                        Titicaca Basin, investigating early monumental
+                        architecture, settlement development and the emergence
+                        of social complexity in the south-central Andes.
+                    </p>
+                    <a class="project-link" href="kaillachuro.html">
+                        Explore project →
+                    </a>
+                </div>
+            </article>
+
+            <article class="project">
+                <img class="project-image"
+                     src="images/ramis.JPG"
+                     alt="Archaeological landscape of the Ramis Basin">
+
+                <div class="project-content">
+                    <h2>RAMIS BASIN</h2>
+                    <p class="project-subtitle">
+                        Regional Survey & Landscape Archaeology
+                    </p>
+                    <p class="project-description">
+                        Regional archaeological investigations in the Ramis
+                        Basin, examining settlement patterns, human occupation
+                        and the long-term relationships between communities
+                        and Andean landscapes.
+                    </p>
+                    <a class="project-link" href="ramis.html">
+                        Explore project →
+                    </a>
+                </div>
+            </article>
+
+            <article class="project">
+                <img class="project-image"
+                     src="images/Pacifico.jpg"
+                     alt="Archaeological site of El Pacífico">
+
+                <div class="project-content">
+                    <h2>EL PACÍFICO</h2>
+                    <p class="project-subtitle">
+                        Formative Period Architecture & Landscape
+                    </p>
+                    <p class="project-description">
+                        Research on early architecture and the construction
+                        of social landscapes during the Formative period
+                        on the central coast of Peru.
+                    </p>
+                    <a class="project-link" href="el-pacifico.html">
+                        Explore project →
+                    </a>
+                </div>
+            </article>
+
+            <article class="project">
+                <img class="project-image"
+                     src="images/digital-archaeology.jpg"
+                     alt="Digital archaeological recording and remote sensing">
+
+                <div class="project-content">
+                    <h2>DIGITAL ARCHAEOLOGY & REMOTE SENSING</h2>
+                    <p class="project-subtitle">
+                        LiDAR, GIS, Ground-Penetrating Radar & Spatial Analysis
+                    </p>
+                    <p class="project-description">
+                        The application of digital methods and remote sensing
+                        technologies to archaeological research, including
+                        three-dimensional recording, landscape analysis and
+                        geophysical prospection.
+                    </p>
+                    <a class="project-link" href="digital-archaeology.html">
+                        Explore methods →
+                    </a>
+                </div>
+            </article>
+
+        </section>
+
+        <footer>
+            © Luis Flores-Blanco · Andean Archaeology
+        </footer>
+
+    </main>
+</body>
+</html>
+```
