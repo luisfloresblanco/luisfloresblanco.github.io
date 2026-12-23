@@ -1,1 +1,393 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kaillachuro | Luis Flores-Blanco</title>
 
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Georgia, 'Times New Roman', serif;
+            background:
+                linear-gradient(rgba(32, 35, 29, 0.76), rgba(32, 35, 29, 0.82)),
+                url('kaillachuro.jpg') center center / cover fixed;
+            color: #393a32;
+        }
+
+        .page {
+            min-height: 100vh;
+            padding: 45px 7% 75px;
+        }
+
+        .container {
+            max-width: 1050px;
+            margin: auto;
+        }
+
+        .back-link {
+            display: inline-block;
+            color: #dfc38b;
+            font-family: Arial, sans-serif;
+            font-size: 14px;
+            text-decoration: none;
+            margin-bottom: 28px;
+        }
+
+        .back-link:hover {
+            text-decoration: underline;
+        }
+
+        h1 {
+            color: #f8f5ec;
+            font-size: 44px;
+            font-weight: normal;
+            letter-spacing: 2px;
+            margin: 0 0 10px;
+        }
+
+        .subtitle {
+            color: #e4ddcf;
+            font-family: Arial, sans-serif;
+            font-size: 15px;
+            line-height: 1.7;
+            margin: 0 0 38px;
+        }
+
+        .section {
+            background: rgba(248, 246, 239, 0.95);
+            border: 1px solid rgba(214, 174, 97, 0.65);
+            border-radius: 5px;
+            padding: 30px 35px;
+            margin-bottom: 25px;
+        }
+
+        h2 {
+            color: #806b43;
+            font-size: 25px;
+            font-weight: normal;
+            margin: 0 0 18px;
+            letter-spacing: 0.5px;
+        }
+
+        h3 {
+            color: #806b43;
+            font-size: 19px;
+            font-weight: normal;
+            margin: 22px 0 10px;
+        }
+
+        p {
+            font-family: Arial, sans-serif;
+            font-size: 14px;
+            line-height: 1.85;
+            color: #484940;
+            margin: 0 0 14px;
+        }
+
+        .project-details {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+            margin-top: 25px;
+        }
+
+        .detail {
+            background: rgba(222, 215, 196, 0.35);
+            padding: 17px;
+            border-radius: 4px;
+        }
+
+        .detail strong {
+            display: block;
+            color: #806b43;
+            font-family: Arial, sans-serif;
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 7px;
+        }
+
+        .detail span {
+            font-family: Arial, sans-serif;
+            font-size: 14px;
+            color: #494a42;
+            line-height: 1.5;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 18px;
+            margin-top: 20px;
+        }
+
+        .gallery img {
+            width: 100%;
+            height: 260px;
+            object-fit: cover;
+            display: block;
+            border-radius: 3px;
+        }
+
+        .gallery-placeholder {
+            background: #e8e3d7;
+            min-height: 220px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 20px;
+            color: #82775f;
+            font-family: Arial, sans-serif;
+            font-size: 13px;
+            border: 1px dashed #b8a982;
+        }
+
+        .publication {
+            border-left: 3px solid #c6a66b;
+            padding: 5px 0 5px 18px;
+            margin-top: 15px;
+        }
+
+        .publication a {
+            color: #9b7940;
+            text-decoration: none;
+            font-family: Arial, sans-serif;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        .publication a:hover {
+            text-decoration: underline;
+        }
+
+        .coming-soon {
+            color: #897c62;
+            font-style: italic;
+            font-size: 13px;
+        }
+
+        footer {
+            text-align: center;
+            color: #e4ddcf;
+            font-family: Arial, sans-serif;
+            font-size: 12px;
+            margin-top: 40px;
+        }
+
+        @media (max-width: 700px) {
+            .page {
+                padding: 30px 5% 50px;
+            }
+
+            h1 {
+                font-size: 34px;
+            }
+
+            .section {
+                padding: 23px;
+            }
+
+            .project-details,
+            .gallery {
+                grid-template-columns: 1fr;
+            }
+
+            .gallery img {
+                height: 230px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+<main class="page">
+<div class="container">
+
+    <a class="back-link" href="fieldwork.html">← Back to Fieldwork</a>
+
+    <h1>KAILLACHURO</h1>
+
+    <p class="subtitle">
+        Early Monumental Architecture and the Emergence of Social Complexity
+        in the Lake Titicaca Basin, South-Central Andes
+    </p>
+
+    <section class="section">
+        <h2>Project Overview</h2>
+
+        <p>
+            Kaillachuro is an important archaeological site in the Lake
+            Titicaca Basin of the south-central Andes. My research at the
+            site investigates the development of early monumental
+            architecture and the social transformations that accompanied
+            the emergence of increasingly complex communities during the
+            Late Archaic and Early Formative periods.
+        </p>
+
+        <p>
+            Through archaeological excavations, architectural analysis
+            and the study of material culture, this research explores
+            how early Andean communities organised collective activities,
+            constructed monumental spaces and negotiated new forms of
+            social relationships.
+        </p>
+
+        <div class="project-details">
+            <div class="detail">
+                <strong>Location</strong>
+                <span>Lake Titicaca Basin, Peru</span>
+            </div>
+
+            <div class="detail">
+                <strong>Chronology</strong>
+                <span>Approximately 5300–3500 BP</span>
+            </div>
+
+            <div class="detail">
+                <strong>Research focus</strong>
+                <span>Early architecture and social complexity</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <h2>Research Questions</h2>
+
+        <p>
+            The research examines the relationship between monumental
+            architecture, community organisation and social change
+            in early Andean societies.
+        </p>
+
+        <h3>Architecture and collective action</h3>
+        <p>
+            How did early communities organise the construction and
+            use of monumental spaces? What can architectural sequences
+            reveal about collective labour and social cooperation?
+        </p>
+
+        <h3>Social complexity and inequality</h3>
+        <p>
+            Can monumental architecture emerge in societies without
+            institutionalised political hierarchy? What archaeological
+            evidence helps us understand the organisation of early
+            communities?
+        </p>
+
+        <h3>Landscape and community</h3>
+        <p>
+            How did architecture shape the relationship between
+            communities, their surroundings and the places where
+            collective activities took place?
+        </p>
+    </section>
+
+    <section class="section">
+        <h2>Archaeological Excavations</h2>
+
+        <p>
+            Excavations at Kaillachuro provide evidence for the
+            construction history and organisation of early monumental
+            architecture. The investigation combines stratigraphic
+            recording, architectural documentation and the analysis
+            of archaeological materials to reconstruct the development
+            of the site.
+        </p>
+
+        <p class="coming-soon">
+            Detailed excavation descriptions and fieldwork documentation
+            will be added to this section.
+        </p>
+    </section>
+
+    <section class="section">
+        <h2>Architecture & Landscape</h2>
+
+        <p>
+            The study of architectural features and their spatial
+            relationships provides an opportunity to investigate
+            how monumental spaces were constructed, experienced
+            and integrated into the broader Andean landscape.
+        </p>
+
+        <p class="coming-soon">
+            Architectural plans, landscape photographs and additional
+            documentation will be included here.
+        </p>
+    </section>
+
+    <section class="section">
+        <h2>Fieldwork Gallery</h2>
+
+        <p>
+            A selection of photographs documenting archaeological
+            excavations, architectural features and the landscape
+            of Kaillachuro.
+        </p>
+
+        <div class="gallery">
+            <div class="gallery-placeholder">
+                Excavation photograph — to be added
+            </div>
+
+            <div class="gallery-placeholder">
+                Architectural documentation — to be added
+            </div>
+
+            <div class="gallery-placeholder">
+                Fieldwork photograph — to be added
+            </div>
+
+            <div class="gallery-placeholder">
+                Landscape photograph — to be added
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <h2>Selected Publication</h2>
+
+        <div class="publication">
+            <p>
+                Flores-Blanco, L. & Aldenderfer, M. (2025).
+                Kaillachuro: Early Monumental Architecture in the
+                Titicaca Basin, 5000–3500 BP.
+                <em>Antiquity, 99</em>(405).
+            </p>
+
+            <a href="https://doi.org/10.15184/aqy.2025.40"
+               target="_blank">
+                View publication and DOI ↗
+            </a>
+        </div>
+    </section>
+
+    <section class="section">
+        <h2>Fieldwork Videos</h2>
+
+        <p>
+            Videos documenting archaeological excavations and
+            field activities at Kaillachuro will be added here.
+        </p>
+
+        <p class="coming-soon">
+            Coming soon.
+        </p>
+    </section>
+
+    <footer>
+        © Luis Flores-Blanco · Andean Archaeology
+    </footer>
+
+</div>
+</main>
+</body>
+</html>
+```
