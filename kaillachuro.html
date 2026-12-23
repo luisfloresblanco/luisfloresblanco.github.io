@@ -15,7 +15,10 @@
             margin: 0;
             font-family: Georgia, 'Times New Roman', serif;
             background:
-                linear-gradient(rgba(32, 35, 29, 0.76), rgba(32, 35, 29, 0.82)),
+                linear-gradient(
+                    rgba(32, 35, 29, 0.76),
+                    rgba(32, 35, 29, 0.82)
+                ),
                 url('kaillachuro.jpg') center center / cover fixed;
             color: #393a32;
         }
@@ -120,33 +123,28 @@
             line-height: 1.5;
         }
 
+        /* Archaeological excavation gallery */
+
         .gallery {
             display: grid;
             grid-template-columns: repeat(2, 1fr);
             gap: 18px;
-            margin-top: 20px;
+            margin-top: 22px;
         }
 
         .gallery img {
             width: 100%;
-            height: 260px;
+            height: 270px;
             object-fit: cover;
+            object-position: center;
             display: block;
             border-radius: 3px;
+            cursor: pointer;
+            transition: transform 0.3s ease;
         }
 
-        .gallery-placeholder {
-            background: #e8e3d7;
-            min-height: 220px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            text-align: center;
-            padding: 20px;
-            color: #82775f;
-            font-family: Arial, sans-serif;
-            font-size: 13px;
-            border: 1px dashed #b8a982;
+        .gallery img:hover {
+            transform: scale(1.025);
         }
 
         .publication {
@@ -171,6 +169,41 @@
             color: #897c62;
             font-style: italic;
             font-size: 13px;
+        }
+
+        /* Enlarged photograph */
+
+        .lightbox {
+            display: none;
+            position: fixed;
+            z-index: 1000;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.92);
+            align-items: center;
+            justify-content: center;
+            padding: 35px;
+            cursor: pointer;
+        }
+
+        .lightbox img {
+            max-width: 95%;
+            max-height: 90vh;
+            object-fit: contain;
+            border-radius: 3px;
+        }
+
+        .lightbox.active {
+            display: flex;
+        }
+
+        .close-lightbox {
+            position: absolute;
+            top: 20px;
+            right: 30px;
+            color: white;
+            font-family: Arial, sans-serif;
+            font-size: 35px;
+            cursor: pointer;
         }
 
         footer {
@@ -200,46 +233,58 @@
             }
 
             .gallery img {
-                height: 230px;
+                height: 240px;
+            }
+
+            .lightbox {
+                padding: 15px;
             }
         }
     </style>
 </head>
 
 <body>
+
 <main class="page">
 <div class="container">
 
-    <a class="back-link" href="fieldwork.html">← Back to Fieldwork</a>
+    <a class="back-link" href="fieldwork.html">
+        ← Back to Fieldwork
+    </a>
 
     <h1>KAILLACHURO</h1>
 
     <p class="subtitle">
-        Early Monumental Architecture and the Emergence of Social Complexity
-        in the Lake Titicaca Basin, South-Central Andes
+        Early Monumental Architecture and the Emergence of Social
+        Complexity in the Lake Titicaca Basin, South-Central Andes
     </p>
 
+    <!-- PROJECT OVERVIEW -->
+
     <section class="section">
+
         <h2>Project Overview</h2>
 
         <p>
-            Kaillachuro is an important archaeological site in the Lake
-            Titicaca Basin of the south-central Andes. My research at the
-            site investigates the development of early monumental
-            architecture and the social transformations that accompanied
-            the emergence of increasingly complex communities during the
-            Late Archaic and Early Formative periods.
+            Kaillachuro is an important archaeological site in the
+            Lake Titicaca Basin of the south-central Andes. My research
+            at the site investigates the development of early
+            monumental architecture and the social transformations
+            that accompanied the emergence of increasingly complex
+            communities during the Late Archaic and Early Formative
+            periods.
         </p>
 
         <p>
             Through archaeological excavations, architectural analysis
             and the study of material culture, this research explores
             how early Andean communities organised collective activities,
-            constructed monumental spaces and negotiated new forms of
-            social relationships.
+            constructed monumental spaces and negotiated new forms
+            of social relationships.
         </p>
 
         <div class="project-details">
+
             <div class="detail">
                 <strong>Location</strong>
                 <span>Lake Titicaca Basin, Peru</span>
@@ -254,10 +299,15 @@
                 <strong>Research focus</strong>
                 <span>Early architecture and social complexity</span>
             </div>
+
         </div>
+
     </section>
 
+    <!-- RESEARCH QUESTIONS -->
+
     <section class="section">
+
         <h2>Research Questions</h2>
 
         <p>
@@ -266,14 +316,16 @@
             in early Andean societies.
         </p>
 
-        <h3>Architecture and collective action</h3>
+        <h3>Architecture and Collective Action</h3>
+
         <p>
             How did early communities organise the construction and
             use of monumental spaces? What can architectural sequences
             reveal about collective labour and social cooperation?
         </p>
 
-        <h3>Social complexity and inequality</h3>
+        <h3>Social Complexity and Inequality</h3>
+
         <p>
             Can monumental architecture emerge in societies without
             institutionalised political hierarchy? What archaeological
@@ -281,15 +333,20 @@
             communities?
         </p>
 
-        <h3>Landscape and community</h3>
+        <h3>Landscape and Community</h3>
+
         <p>
             How did architecture shape the relationship between
             communities, their surroundings and the places where
             collective activities took place?
         </p>
+
     </section>
 
+    <!-- ARCHAEOLOGICAL EXCAVATIONS -->
+
     <section class="section">
+
         <h2>Archaeological Excavations</h2>
 
         <p>
@@ -301,13 +358,61 @@
             of the site.
         </p>
 
-        <p class="coming-soon">
-            Detailed excavation descriptions and fieldwork documentation
-            will be added to this section.
+        <p>
+            The photographs below document different aspects of
+            archaeological fieldwork at Kaillachuro.
         </p>
+
+        <div class="gallery">
+
+            <img src="images/kaillachuro-excavation-01.JPG"
+                 alt="Kaillachuro archaeological excavation 1"
+                 loading="lazy">
+
+            <img src="images/kaillachuro-excavation-02.JPG"
+                 alt="Kaillachuro archaeological excavation 2"
+                 loading="lazy">
+
+            <img src="images/kaillachuro-excavation-03.JPG"
+                 alt="Kaillachuro archaeological excavation 3"
+                 loading="lazy">
+
+            <img src="images/kaillachuro-excavation-04.JPG"
+                 alt="Kaillachuro archaeological excavation 4"
+                 loading="lazy">
+
+            <img src="images/kaillachuro-excavation-05.JPG"
+                 alt="Kaillachuro archaeological excavation 5"
+                 loading="lazy">
+
+            <img src="images/kaillachuro-excavation-06.JPG"
+                 alt="Kaillachuro archaeological excavation 6"
+                 loading="lazy">
+
+            <img src="images/kaillachuro-excavation-07.JPG"
+                 alt="Kaillachuro archaeological excavation 7"
+                 loading="lazy">
+
+            <img src="images/kaillachuro-excavation-08.JPG"
+                 alt="Kaillachuro archaeological excavation 8"
+                 loading="lazy">
+
+            <img src="images/kaillachuro-excavation-09.JPG"
+                 alt="Kaillachuro archaeological excavation 9"
+                 loading="lazy">
+
+            <img src="images/kaillachuro-excavation-10.JPG"
+                 alt="Kaillachuro archaeological excavation 10"
+                 loading="lazy">
+
+        </div>
+
     </section>
 
+    <!-- ARCHITECTURE AND LANDSCAPE -->
+
     <section class="section">
+
         <h2>Architecture & Landscape</h2>
 
         <p>
@@ -319,42 +424,19 @@
 
         <p class="coming-soon">
             Architectural plans, landscape photographs and additional
-            documentation will be included here.
-        </p>
-    </section>
-
-    <section class="section">
-        <h2>Fieldwork Gallery</h2>
-
-        <p>
-            A selection of photographs documenting archaeological
-            excavations, architectural features and the landscape
-            of Kaillachuro.
+            documentation will be included in this section.
         </p>
 
-        <div class="gallery">
-            <div class="gallery-placeholder">
-                Excavation photograph — to be added
-            </div>
-
-            <div class="gallery-placeholder">
-                Architectural documentation — to be added
-            </div>
-
-            <div class="gallery-placeholder">
-                Fieldwork photograph — to be added
-            </div>
-
-            <div class="gallery-placeholder">
-                Landscape photograph — to be added
-            </div>
-        </div>
     </section>
 
+    <!-- SELECTED PUBLICATION -->
+
     <section class="section">
+
         <h2>Selected Publication</h2>
 
         <div class="publication">
+
             <p>
                 Flores-Blanco, L. & Aldenderfer, M. (2025).
                 Kaillachuro: Early Monumental Architecture in the
@@ -363,13 +445,19 @@
             </p>
 
             <a href="https://doi.org/10.15184/aqy.2025.40"
-               target="_blank">
+               target="_blank"
+               rel="noopener noreferrer">
                 View publication and DOI ↗
             </a>
+
         </div>
+
     </section>
 
+    <!-- FIELDWORK VIDEOS -->
+
     <section class="section">
+
         <h2>Fieldwork Videos</h2>
 
         <p>
@@ -380,6 +468,7 @@
         <p class="coming-soon">
             Coming soon.
         </p>
+
     </section>
 
     <footer>
@@ -388,6 +477,33 @@
 
 </div>
 </main>
+
+<!-- IMAGE LIGHTBOX -->
+
+<div class="lightbox" id="lightbox">
+    <span class="close-lightbox">&times;</span>
+    <img id="lightbox-image" src=""
+         alt="Enlarged excavation photograph">
+</div>
+
+<script>
+    const galleryImages = document.querySelectorAll('.gallery img');
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImage = document.getElementById('lightbox-image');
+
+    galleryImages.forEach(function(image) {
+        image.addEventListener('click', function() {
+            lightboxImage.src = image.src;
+            lightbox.classList.add('active');
+        });
+    });
+
+    lightbox.addEventListener('click', function() {
+        lightbox.classList.remove('active');
+        lightboxImage.src = '';
+    });
+</script>
+
 </body>
 </html>
 ```
