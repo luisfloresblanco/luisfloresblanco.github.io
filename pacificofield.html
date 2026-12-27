@@ -1,1 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>El Pacifico Fieldwork | Luis Flores-Blanco</title>
 
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Georgia, 'Times New Roman', serif;
+    background:
+        linear-gradient(rgba(32,35,29,0.76), rgba(32,35,29,0.82)),
+        url('kaillachuro.jpg') center center / cover fixed;
+    color: #393a32;
+}
+
+.page {
+    min-height: 100vh;
+    padding: 45px 7% 75px;
+}
+
+.container {
+    max-width: 1050px;
+    margin: auto;
+}
+
+.back-link {
+    display: inline-block;
+    color: #dfc38b;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    text-decoration: none;
+    margin-bottom: 28px;
+}
+
+.back-link:hover {
+    text-decoration: underline;
+}
+
+h1 {
+    color: #f8f5ec;
+    font-size: 44px;
+    font-weight: normal;
+    letter-spacing: 2px;
+    margin: 0 0 10px;
+}
+
+.subtitle {
+    color: #e4ddcf;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.7;
+    margin: 0 0 38px;
+}
+
+.section {
+    background: rgba(248,246,239,0.95);
+    border: 1px solid rgba(214,174,97,0.65);
+    border-radius: 5px;
+    padding: 30px 35px;
+    margin-bottom: 25px;
+}
+
+h2 {
+    color: #806b43;
+    font-size: 25px;
+    font-weight: normal;
+    margin: 0 0 18px;
+}
+
+p {
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    line-height: 1.85;
+    color: #484940;
+    margin: 0 0 14px;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+    margin-top: 22px;
+}
+
+.gallery img {
+    width: 100%;
+    height: 270px;
+    object-fit: contain;
+    object-position: center;
+    background: #e8e3d7;
+    display: block;
+    border-radius: 3px;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.gallery img:hover {
+    transform: scale(1.025);
+}
+
+.coming-soon {
+    color: #897c62;
+    font-style: italic;
+    font-size: 13px;
+}
+
+.lightbox {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    inset: 0;
+    background: rgba(0,0,0,0.92);
+    align-items: center;
+    justify-content: center;
+    padding: 35px;
+    cursor: pointer;
+}
+
+.lightbox img {
+    max-width: 95%;
+    max-height: 90vh;
+    object-fit: contain;
+}
+
+.lightbox.active {
+    display: flex;
+}
+
+.close-lightbox {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    color: white;
+    font-family: Arial, sans-serif;
+    font-size: 35px;
+}
+
+footer {
+    text-align: center;
+    color: #e4ddcf;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    margin-top: 40px;
+}
+
+@media (max-width:700px) {
+    .page {
+        padding: 30px 5% 50px;
+    }
+
+    h1 {
+        font-size: 34px;
+    }
+
+    .section {
+        padding: 23px;
+    }
+
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery img {
+        height: 240px;
+    }
+
+    .lightbox {
+        padding: 15px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<main class="page">
+<div class="container">
+
+<a class="back-link" href="fieldwork.html">
+    ← Back to Fieldwork
+</a>
+
+<h1>KAILLACHURO</h1>
+
+<p class="subtitle">
+    Archaeological Excavations · Lima, Peru
+</p>
+
+<!-- ARCHAEOLOGICAL EXCAVATIONS -->
+
+<section class="section">
+
+<h2>Archaeological Excavations</h2>
+
+<p>
+    Photographs documenting archaeological excavations
+    and field activities at El Pacifico, in the Peruvian central coast of the Andes.
+</p>
+
+<div class="gallery">
+
+<img src="images/Pacifico1.jpg" alt="El Pacifico excavation 1" loading="lazy">
+<img src="images/Pacifico2.jpg" alt="El Pacifico excavation 2" loading="lazy">
+<img src="images/Pacifico3.jpg" alt="El Pacifico excavation 3" loading="lazy">
+<img src="images/Pacifico4.jpg" alt="El Pacifico excavation 4" loading="lazy">
+<img src="images/Pacifico5.jpg" alt="El Pacifico excavation 5" loading="lazy">
+<img src="images/Pacifico6.jpg" alt="El Pacifico excavation 6" loading="lazy">
+<img src="images/Pacifico7.jpg" alt="El Pacifico excavation 7" loading="lazy">
+<img src="images/Pacifico8.jpg" alt="El Pacifico excavation 8" loading="lazy">
+<img src="images/Pacifico9.jpg" alt="El Pacifico excavation 9" loading="lazy">
+<img src="images/Pacifico0.jpg" alt="El Pacifico excavation 10" loading="lazy">
+
+</div>
+</section>
+
+<footer>
+    © Luis Flores-Blanco · Andean Archaeology
+</footer>
+
+</div>
+</main>
+
+<!-- IMAGE LIGHTBOX -->
+
+<div class="lightbox" id="lightbox">
+    <span class="close-lightbox">&times;</span>
+    <img id="lightbox-image" src="" alt="Enlarged excavation photograph">
+</div>
+
+<script>
+const galleryImages = document.querySelectorAll('.gallery img');
+const lightbox = document.getElementById('lightbox');
+const lightboxImage = document.getElementById('lightbox-image');
+
+galleryImages.forEach(function(image) {
+    image.addEventListener('click', function() {
+        lightboxImage.src = image.src;
+        lightbox.classList.add('active');
+    });
+});
+
+lightbox.addEventListener('click', function() {
+    lightbox.classList.remove('active');
+    lightboxImage.src = '';
+});
+</script>
+
+</body>
+</html>
